@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="gradMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="gradBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#db2777" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#gradBg)" stroke="url(#gradMain)" stroke-width="1.5" stroke-opacity="0.5"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="url(#gradMain)" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="4 6"/>
+  <path d="M100 44 L62 148 L76 148 L100 76 L124 148 L138 148 Z" fill="url(#gradMain)"/>
+  <rect x="72" y="114" width="56" height="10" rx="5" fill="url(#gradMain)" opacity="0.9"/>
+  <text x="100" y="172" text-anchor="middle"
+        font-family="'Poppins', 'Segoe UI', sans-serif"
+        font-size="20" font-weight="600" letter-spacing="6"
+        fill="url(#gradMain)" opacity="0.85">dev</text>
+  <circle cx="140" cy="56" r="5" fill="#db2777" opacity="0.8"/>
+  <circle cx="60" cy="148" r="3" fill="#7c3aed" opacity="0.6"/>
+</svg>

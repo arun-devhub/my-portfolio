@@ -1,0 +1,113 @@
+/* ===== NAVIBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(6, 6, 15, 0.75);
+  border-bottom: 1px solid var(--border-glass);
+  transition: var(--transition);
+}
+
+.navbar.scrolled {
+  padding: 12px 60px;
+  box-shadow: var(--shadow-glow);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 700;
+  background: var(--gradient-hero);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 0.5px;
+  transition: var(--transition);
+}
+
+.logo:hover {
+  opacity: 0.85;
+  transform: scale(1.02);
+}
+
+.logo-icon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  filter: drop-shadow(0 0 6px rgba(124, 58, 237, 0.5));
+  transition: var(--transition);
+}
+
+.logo:hover .logo-icon {
+  filter: drop-shadow(0 0 12px rgba(219, 39, 119, 0.7));
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 36px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  letter-spacing: 0.5px;
+  transition: var(--transition);
+  position: relative;
+}
+
+.nav-links li::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--gradient-hero);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: var(--text-primary);
+}
+
+.nav-links li:hover::after {
+  width: 100%;
+}
+
+.nav-cta {
+  background: var(--gradient-hero);
+  color: #fff !important;
+  padding: 8px 22px;
+  border-radius: 50px;
+  font-weight: 600;
+  -webkit-text-fill-color: #fff !important;
+  transition: var(--transition) !important;
+  box-shadow: 0 4px 15px var(--accent-glow);
+}
+
+.nav-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px var(--accent-glow) !important;
+}
+
+.nav-cta::after {
+  display: none !important;
+}
